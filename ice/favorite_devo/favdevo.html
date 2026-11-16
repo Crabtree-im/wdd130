@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Favorite Devotionals</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-image">
+        <h1>My Favorite<br>Devotionals</h1>
+      </div>
+    </header>
+    <main>
+      <div class="content-box">
+        <section aria-labelledby="favorites-heading">
+          <h2 id="favorites-heading">Devotionals Worth Remembering</h2>
+          <p class="intro">A few messages from BYU-Idaho that have inspired me.</p>
+          <div class="table-wrapper">
+            <table>
+              <caption>My favorite BYU-Idaho devotionals</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Speaker</th>
+                  <th scope="col">Title</th>
+                  <th scope="col">Location</th>
+                  <th scope="col">Year</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Jennifer E. Meredith</td>
+                  <td>The Secret to a Life of Joy</td>
+                  <td>Rexburg, Idaho</td>
+                  <td>2025</td>
+                </tr>
+                <tr>
+                  <td>Neil L. Andersen</td>
+                  <td>Facing Mortality as Adults: Marriage, Children, and the Temple</td>
+                  <td>Rexburg, Idaho</td>
+                  <td>2024</td>
+                </tr>
+                <tr>
+                  <td>Nate Wise</td>
+                  <td>A Blessed and Happy State</td>
+                  <td>Rexburg, Idaho</td>
+                  <td>2024</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="form-section" aria-labelledby="add-heading">
+          <h2 id="add-heading">Add a Favorite</h2>
+          <p class="intro">Share a devotional you would add to the list.</p>
+          <form>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="speaker">Speaker</label>
+                <input id="speaker" name="speaker" type="text" placeholder="Speaker's name" required>
+              </div>
+              <div class="form-field">
+                <label for="title">Title</label>
+                <input id="title" name="title" type="text" placeholder="Devotional title" required>
+              </div>
+              <div class="form-field">
+                <label for="location">Location</label>
+                <input id="location" name="location" type="text" placeholder="City, state" required>
+              </div>
+              <div class="form-field">
+                <label for="year">Year</label>
+                <input id="year" name="year" type="number" min="1900" max="2100" placeholder="2025" required>
+              </div>
+            </div>
+            <button type="submit">Add Devotional</button>
+          </form>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

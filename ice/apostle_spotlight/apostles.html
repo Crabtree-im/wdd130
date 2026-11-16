@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apostles Spotlights</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a4d8e 0%, #2563a8 50%, #1e3a5f 100%);
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background: rgba(26, 77, 142, 0.9);
+            border-radius: 30px;
+            padding: 40px;
+            max-width: 900px;
+            width: 100%;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+            border: 3px solid #2a5aa6;
+        }
+
+        .title-section {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        h2 {
+            color: #b3d9ff;
+            font-size: 1.3rem;
+            font-weight: normal;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+
+        .apostles-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            justify-items: center;
+        }
+
+        .apostle {
+            position: relative;
+            width: 120px;
+            height: 120px;
+        }
+
+        .apostle img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 6px solid white;
+            object-fit: cover;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .apostle:nth-child(1) img:hover {
+            border-color: #ffd700;
+            box-shadow: 0 8px 20px rgba(255, 215, 0, 0.5);
+        }
+
+        .apostle:nth-child(2) img:hover {
+            border-color: #ff6b6b;
+            box-shadow: 0 8px 20px rgba(255, 107, 107, 0.5);
+        }
+
+        .apostle:nth-child(3) img:hover {
+            border-color: #4ecdc4;
+            box-shadow: 0 8px 20px rgba(78, 205, 196, 0.5);
+        }
+
+        .apostle:nth-child(4) img:hover {
+            border-color: #a78bfa;
+            box-shadow: 0 8px 20px rgba(167, 139, 250, 0.5);
+        }
+
+        .apostle:nth-child(5) img:hover {
+            border-color: #ffd700;
+            box-shadow: 0 8px 20px rgba(255, 215, 0, 0.5);
+        }
+
+        .apostle:nth-child(6) img:hover {
+            border-color: #ff6b6b;
+            box-shadow: 0 8px 20px rgba(255, 107, 107, 0.5);
+        }
+
+        .apostle:nth-child(7) img:hover {
+            border-color: #4ecdc4;
+            box-shadow: 0 8px 20px rgba(78, 205, 196, 0.5);
+        }
+
+        .apostle:nth-child(8) img:hover {
+            border-color: #a78bfa;
+            box-shadow: 0 8px 20px rgba(167, 139, 250, 0.5);
+        }
+
+        .apostle:nth-child(9) img:hover {
+            border-color: #ffd700;
+            box-shadow: 0 8px 20px rgba(255, 215, 0, 0.5);
+        }
+
+        .apostle:nth-child(10) img:hover {
+            border-color: #ff6b6b;
+            box-shadow: 0 8px 20px rgba(255, 107, 107, 0.5);
+        }
+
+        .apostle:nth-child(11) img:hover {
+            border-color: #4ecdc4;
+            box-shadow: 0 8px 20px rgba(78, 205, 196, 0.5);
+        }
+
+        .apostle:nth-child(12) img:hover {
+            border-color: #a78bfa;
+            box-shadow: 0 8px 20px rgba(167, 139, 250, 0.5);
+        }
+
+        .apostle:nth-child(13) img:hover {
+            border-color: #ffd700;
+            box-shadow: 0 8px 20px rgba(255, 215, 0, 0.5);
+        }
+
+        .apostle:nth-child(14) img:hover {
+            border-color: #ff6b6b;
+            box-shadow: 0 8px 20px rgba(255, 107, 107, 0.5);
+        }
+
+        .apostle:nth-child(15) img:hover {
+            border-color: #4ecdc4;
+            box-shadow: 0 8px 20px rgba(78, 205, 196, 0.5);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1rem;
+            }
+
+            .apostles-grid {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 15px;
+            }
+
+            .apostle {
+                width: 100px;
+                height: 100px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 1.4rem;
+            }
+
+            h2 {
+                font-size: 0.9rem;
+            }
+
+            .apostles-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+
+            .apostle {
+                width: 80px;
+                height: 80px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="title-section">
+            <h1>First Presidency</h1>
+            <h2>Quorum of the Twelve Apostles</h2>
+        </div>
+        
+        <div class="apostles-grid">
+            <div class="apostle">
+                <img src="images/cook.webp" alt="David A. Cook">
+            </div>
+            <div class="apostle">
+                <img src="images/oaks.webp" alt="Dallin H. Oaks">
+            </div>
+            <div class="apostle">
+                <img src="images/eyring.webp" alt="Henry B. Eyring">
+            </div>
+            <div class="apostle">
+                <img src="images/uchtdorf.webp" alt="Dieter F. Uchtdorf">
+            </div>
+            <div class="apostle">
+                <img src="images/anderson.webp" alt="Neil L. Andersen">
+            </div>
+            <div class="apostle">
+                <img src="images/bednar.webp" alt="David A. Bednar">
+            </div>
+            <div class="apostle">
+                <img src="images/causse.webp" alt="Hugo E. Causse">
+            </div>
+            <div class="apostle">
+                <img src="images/christofferson.webp" alt="D. Todd Christofferson">
+            </div>
+            <div class="apostle">
+                <img src="images/gilbert.webp" alt="John H. Gilbert">
+            </div>
+            <div class="apostle">
+                <img src="images/gong.webp" alt="Gerrit W. Gong">
+            </div>
+            <div class="apostle">
+                <img src="images/kearon.webp" alt="Dale G. Kearon">
+            </div>
+            <div class="apostle">
+                <img src="images/rasband.webp" alt="Ronald A. Rasband">
+            </div>
+            <div class="apostle">
+                <img src="images/renlund.webp" alt="Brent H. Renlund">
+            </div>
+            <div class="apostle">
+                <img src="images/soares.webp" alt="Joaquín E. Soares">
+            </div>
+            <div class="apostle">
+                <img src="images/stevenson.webp" alt="Gary E. Stevenson">
+            </div>
+        </div>
+    </div>
+</body>
+</html>

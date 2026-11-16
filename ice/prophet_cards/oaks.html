@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dallin H. Oaks - Prophet Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes shimmer {
+            0%, 100% {
+                box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+            }
+            50% {
+                box-shadow: 0 12px 40px rgba(255, 152, 0, 0.3);
+            }
+        }
+
+        @keyframes slideInName {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes glow {
+            0%, 100% {
+                text-shadow: 0 0 10px rgba(255, 152, 0, 0);
+            }
+            50% {
+                text-shadow: 0 0 20px rgba(255, 152, 0, 0.4);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-8px);
+            }
+        }
+
+        html, body {
+            height: 100%;
+        }
+
+        body {
+            background: linear-gradient(135deg, #FFECD7 0%, #FFE4C4 50%, #FFD7B5 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 50%, rgba(255, 152, 0, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, rgba(255, 184, 77, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+            overflow: hidden;
+            width: 100%;
+            max-width: 420px;
+            animation: fadeInUp 0.8s ease-out;
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            border: 2px solid rgba(255, 152, 0, 0.1);
+        }
+
+        .card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 16px 50px rgba(255, 152, 0, 0.3);
+            animation: shimmer 2s ease-in-out infinite;
+        }
+
+        .card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #FF9800, #FFB74D, #FF9800);
+            z-index: 10;
+        }
+
+        .card-image {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            display: block;
+            filter: brightness(1) contrast(1.05);
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .card:hover .card-image {
+            filter: brightness(1.08) contrast(1.1);
+        }
+
+        .image-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.1) 100%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            z-index: 5;
+        }
+
+        .card:hover .image-overlay {
+            opacity: 1;
+        }
+
+        .card-content {
+            padding: 40px 28px;
+            text-align: center;
+            background: linear-gradient(to bottom, rgba(255, 255, 255, 1), rgba(255, 250, 245, 0.7));
+            position: relative;
+        }
+
+        .card-content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 20px;
+            right: 20px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255, 152, 0, 0.2), transparent);
+        }
+
+        .divider {
+            width: 50px;
+            height: 3px;
+            background: linear-gradient(90deg, rgba(255, 152, 0, 0.3), rgba(255, 152, 0, 0.8), rgba(255, 152, 0, 0.3));
+            margin: 0 auto 20px;
+            border-radius: 2px;
+            animation: slideInName 0.6s ease-out 0.1s both;
+        }
+
+        .card-content h1 {
+            font-size: 32px;
+            color: #1a1a1a;
+            margin-bottom: 8px;
+            animation: slideInName 0.6s ease-out 0.2s both;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover .card-content h1 {
+            animation: glow 2s ease-in-out infinite;
+        }
+
+        .card-content .title {
+            font-size: 15px;
+            color: #FF9800;
+            font-style: italic;
+            margin-bottom: 20px;
+            font-weight: 600;
+            animation: slideInName 0.6s ease-out 0.3s both;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+        }
+
+        .card-content p {
+            font-size: 13px;
+            color: #555;
+            line-height: 1.8;
+            animation: slideInName 0.6s ease-out 0.4s both;
+            letter-spacing: 0.3px;
+        }
+
+        .badge-container {
+            margin-top: 24px;
+            animation: slideInName 0.6s ease-out 0.5s both;
+        }
+
+        .badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #FF9800, #FFB74D, #FF9800);
+            background-size: 200% 200%;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            box-shadow: 0 4px 15px rgba(255, 152, 0, 0.35);
+            transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .badge::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s;
+        }
+
+        .badge:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 6px 25px rgba(255, 152, 0, 0.45);
+            animation: float 2s ease-in-out infinite;
+        }
+
+        .badge:hover::before {
+            left: 100%;
+        }
+
+        .info-section {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 152, 0, 0.1);
+            animation: slideInName 0.6s ease-out 0.6s both;
+            font-size: 12px;
+            color: #999;
+            letter-spacing: 0.5px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 480px) {
+            .card {
+                max-width: 100%;
+            }
+
+            .card-content {
+                padding: 30px 20px;
+            }
+
+            .card-content h1 {
+                font-size: 26px;
+            }
+
+            .card-image {
+                height: 250px;
+            }
+        }
+
+        /* Accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="image-overlay"></div>
+            <img src="images/oaks.webp" alt="Dallin H. Oaks" class="card-image">
+            <div class="card-content">
+                <div class="divider"></div>
+                <h1>Dallin H. Oaks</h1>
+                <p class="title">President of the Church</p>
+                <p>Dallin Harris Oaks is an American religious leader and former judge who has been the President of The Church of Jesus Christ of Latter-day Saints since 2018. Under his leadership, the Church continues to grow and serve millions worldwide.</p>
+                <div class="badge-container">
+                    <div class="badge">✨ Church Leader ✨</div>
+                </div>
+                <div class="info-section">
+                    Inspired Design • Built with HTML & CSS
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Dogs 101 - Personal Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: #333333;
+            background-color: #f9f7f4;
+        }
+
+        header {
+            background-color: #2d5016;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            font-style: italic;
+            color: #d4a852;
+        }
+
+        nav {
+            background-color: #2d5016;
+            padding: 0 2rem;
+            border-bottom: 3px solid #d4a852;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav li {
+            margin: 0.5rem 1.5rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #d4a852;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .intro-section {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 3rem;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .intro-section h2 {
+            color: #2d5016;
+            margin-bottom: 1rem;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .project-card {
+            background-color: white;
+            border-left: 4px solid #d4a852;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .project-card h3 {
+            color: #2d5016;
+            margin-bottom: 0.5rem;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .project-card p {
+            color: #666;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        .project-card a {
+            display: inline-block;
+            background-color: #d4a852;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+
+        .project-card a:hover {
+            background-color: #2d5016;
+        }
+
+        .status-banner {
+            background-color: #d4a852;
+            color: #2d5016;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        footer {
+            background-color: #2d5016;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            margin-bottom: 0.5rem;
+        }
+
+        .coming-soon {
+            background-color: #f0f0f0;
+            color: #999;
+        }
+
+        .coming-soon a {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+
+        .coming-soon a:hover {
+            background-color: #ccc;
+            transform: none;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav li {
+                margin: 0.5rem 0;
+            }
+
+            .container {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🐕 Service Dogs 101</h1>
+        <p>Your Guide to Service Dog Rights and Regulations</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="status-banner">
+            🚀 Site Under Development - New Pages Coming Soon!
+        </div>
+
+        <div class="intro-section">
+            <h2>Welcome to Service Dogs 101</h2>
+            <p>
+                This is a comprehensive resource dedicated to helping service dog handlers understand their rights, 
+                navigate regulations, and confidently advocate for themselves. Whether you're a newly certified handler 
+                or an experienced advocate, you'll find practical, up-to-date information about federal laws, state regulations, 
+                air travel procedures, housing rights, and more.
+            </p>
+            <p style="margin-top: 1rem;">
+                All information is presented in plain language, cutting through legal jargon to give you the knowledge you need.
+            </p>
+        </div>
+
+        <h2 style="color: #2d5016; margin-bottom: 1.5rem; font-family: 'Montserrat', sans-serif;">📚 Projects & Pages</h2>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Rafting Business Site</h3>
+                <p>A complete website for a rafting company featuring site plan, navigation, and service information.</p>
+                <a href="./wwr/index.html">View Project →</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Tech Portfolio Portal</h3>
+                <p>A showcase of web development projects and assignments completed throughout the WDD130 course.</p>
+                <a href="./tech-portfolio-portal/index.html">View Portfolio →</a>
+            </div>
+
+            <div class="project-card">
+                <h3>ICE Assignments</h3>
+                <p>Collection of In-Class Exercises including positioning, grids, galleries, and other web design concepts.</p>
+                <a href="./ice/index.html">View Assignments →</a>
+            </div>
+
+            <div class="project-card coming-soon">
+                <h3>Service Dog Law Guide</h3>
+                <p>Comprehensive guide to federal and state service dog regulations and your rights under the law.</p>
+                <a href="#">Coming Soon...</a>
+            </div>
+
+            <div class="project-card coming-soon">
+                <h3>Travel Planning Guide</h3>
+                <p>Step-by-step guide to air travel and transportation with your service dog, including TSA procedures.</p>
+                <a href="#">Coming Soon...</a>
+            </div>
+
+            <div class="project-card coming-soon">
+                <h3>Housing Rights Resource</h3>
+                <p>Your guide to housing rights under HUD regulations and fair housing laws protecting service dog handlers.</p>
+                <a href="#">Coming Soon...</a>
+            </div>
+        </div>
+
+        <div class="intro-section">
+            <h2>About This Portfolio</h2>
+            <p>
+                This site serves as both a portfolio of web development work completed in the WDD130 course 
+                and a foundation for the Service Dogs 101 educational resource. The site demonstrates skills in 
+                HTML, CSS, responsive design, and information architecture.
+            </p>
+            <p style="margin-top: 1rem;">
+                <strong>Color Scheme:</strong> Gold (#D4A852) and Forest Green (#2D5016) with cream backgrounds
+            </p>
+            <p style="margin-top: 0.5rem;">
+                <strong>Fonts:</strong> Montserrat for headings, Lato for body text, Open Sans for navigation
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Service Dogs 101 | WDD130 Course Portfolio</p>
+        <p>Built with HTML, CSS, and ❤️</p>
+    </footer>
+</body>
+</html>
