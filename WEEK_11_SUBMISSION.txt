@@ -1,0 +1,88 @@
+================================================================================
+WEEK 11 SUBMISSION - Client / Developer Team Project - HTML
+================================================================================
+
+STUDENT: Ian Crabtree
+GITHUB USERNAME: Crabtree-im
+DATE: December 3, 2026
+
+================================================================================
+ASSIGNMENT SUMMARY
+================================================================================
+
+This week I completed the HTML structure for two websites using GitHub and 
+GitHub Pages:
+
+ROLE 1 - CLIENT & JUNIOR DEVELOPER:
+My personal website "Service Dog Law & Support" (wdd130-crabtree)
+- Lead Developer: Lev Zurcher (GitHub: lzurch3r)
+- I created the HTML structure based on my site plan
+- Site includes: hero section, navigation, service cards, footer
+- Professional HTML5 semantic structure with responsive CSS styling
+- Published live on GitHub Pages
+
+ROLE 2 - LEAD DEVELOPER:
+Lev's website "Exercise Habit Builder" (wdd130-zurcher)
+- Client: Lev Zurcher (GitHub: lzurch3r)
+- Junior Developer: Landon (GitHub: LandonLHL)
+- I created the homepage HTML structure
+- Assigned Landon to build the sub-pages
+- Shared site plan and project details with team
+- Published live on GitHub Pages
+
+Both sites are:
+✓ Responsive and mobile-friendly
+✓ Using semantic HTML5 structure
+✓ Styled with professional CSS including gradients and animations
+✓ Live on GitHub Pages with working domains
+✓ Ready for junior developers to continue work on sub-pages
+
+================================================================================
+SUBMISSION URLS (4 Required)
+================================================================================
+
+1. LIVE SITE - My Personal Website:
+   https://Crabtree-im.github.io/wdd130-crabtree/
+
+2. LIVE SITE - Lev's Website (I'm Lead Dev):
+   https://Crabtree-im.github.io/wdd130-zurcher/
+
+3. GITHUB REPO - My Personal Website:
+   https://github.com/Crabtree-im/wdd130-crabtree
+
+4. GITHUB REPO - Lev's Website:
+   https://github.com/Crabtree-im/wdd130-zurcher
+
+================================================================================
+TEAM STRUCTURE
+================================================================================
+
+MY ROLES:
+- Client: Service Dog Law & Support (Lead Dev: Lev Zurcher)
+- Lead Developer: Exercise Habit Builder (Client: Lev Zurcher, Junior Dev: Landon)
+- Junior Developer: (Awaiting assignment from other lead developers)
+
+TEAM MEMBERS:
+- Lev Zurcher (lzurch3r) - Client for my site, also my client, junior dev
+- Landon (LandonLHL) - Junior developer on Lev's website team
+
+================================================================================
+WHAT WAS ACCOMPLISHED
+================================================================================
+
+✓ Created index.html homepage for both websites
+✓ Implemented semantic HTML5 structure
+✓ Added professional CSS styling with gradients
+✓ Created responsive navigation menus
+✓ Built hero sections with call-to-action buttons
+✓ Added feature/service cards
+✓ Created footer sections
+✓ Published both sites to GitHub Pages
+✓ Verified live URLs are working
+✓ Committed and pushed all changes to GitHub
+✓ Added team members as collaborators
+✓ Communicated project status with team
+
+================================================================================
+END OF SUBMISSION
+================================================================================
