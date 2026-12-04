@@ -1,0 +1,71 @@
+╔════════════════════════════════════════════════════════════════╗
+║                     START HERE - DO THIS NOW                   ║
+║              Ian Crabtree & Lev Zurcher - Week 11              ║
+╚════════════════════════════════════════════════════════════════╝
+
+YOUR 2 REPOSITORIES (EXACT NAMES):
+
+1. wdd130-zurcher
+   Created by: YOU (Crabtree-im)
+   Live at: https://Crabtree-im.github.io/wdd130-zurcher/
+
+2. wdd130-crabtree
+   Created by: Lev (lzurch3r) or YOU if he doesn't
+   Live at: https://lzurch3r.github.io/wdd130-crabtree/
+
+════════════════════════════════════════════════════════════════
+
+4 URLS YOU'LL SUBMIT (EXACT):
+
+1. https://lzurch3r.github.io/wdd130-crabtree/
+2. https://Crabtree-im.github.io/wdd130-zurcher/
+3. https://github.com/lzurch3r/wdd130-crabtree
+4. https://github.com/Crabtree-im/wdd130-zurcher
+
+════════════════════════════════════════════════════════════════
+
+QUICK EXECUTION (1-2 hours):
+
+1. Go to https://github.com/new
+2. Create: wdd130-zurcher (Public, with README)
+3. Clone it to your computer (GitHub Desktop)
+4. Copy exercise-habit-index.html to index.html
+5. Create styles/style.css and add CSS code
+6. Commit & Push
+7. Enable GitHub Pages
+8. Repeat for wdd130-crabtree
+9. Submit 4 URLs
+
+════════════════════════════════════════════════════════════════
+
+FILES YOU NEED:
+
+Exercise Habit HTML:
+  /Users/icrabtree/workspace/WDD130/exercise-habit-index.html
+
+Service Dog HTML:
+  /Users/icrabtree/workspace/WDD130/service-dog-index.html
+
+CSS Code:
+  /Users/icrabtree/workspace/WDD130/GITHUB_SETUP_AND_SUBMISSION.md
+  (Look for CSS section)
+
+Full Instructions:
+  /Users/icrabtree/workspace/WDD130/FINAL_ACTION_PLAN.md
+
+════════════════════════════════════════════════════════════════
+
+GITHUB URLS TO CREATE:
+
+https://github.com/new?repo_name=wdd130-zurcher&public=true
+https://github.com/new?repo_name=wdd130-crabtree&public=true
+
+════════════════════════════════════════════════════════════════
+
+YOU'VE GOT THIS! START NOW! 🚀
+
+Questions? Read: FINAL_ACTION_PLAN.md
+Steps? Read: QUICK_ACTION_CHECKLIST.md
+CSS? Read: GITHUB_SETUP_AND_SUBMISSION.md
+
+════════════════════════════════════════════════════════════════

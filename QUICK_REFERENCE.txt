@@ -1,0 +1,141 @@
+================================================================================
+                    WEEK 10 TEAM PROJECT - QUICK REFERENCE
+================================================================================
+
+YOUR SITUATION:
+- 2-person team (You & lzurch3r)
+- Behind on assignment
+- Need to coordinate quickly
+
+================================================================================
+IMMEDIATE ACTION (Do THIS first):
+================================================================================
+
+1. CONTACT lzurch3r NOW
+   - Message: Text, email, Discord, or however you have contact
+   - Ask: "Can you help with team project? Here's my site plan..."
+   - Goal: Get their website topic and confirm timeline
+
+2. SHARE YOUR SITE PLAN
+   Location: /Users/icrabtree/workspace/WDD130/wwr/service-dog-site-plan.html
+   Topic: Service Dog Law & Support website
+   Status: COMPLETE - Ready to share
+
+3. GET THEIR WEBSITE TOPIC
+   Wait for response with their site idea
+
+================================================================================
+YOUR THREE ROLES:
+================================================================================
+
+ROLE 1: CLIENT (Your Service Dog Site)
+├─ Status: ✅ SITE PLAN READY
+├─ Lead Dev: lzurch3r
+├─ What to do: Send plan, stay in touch
+└─ Timeline: TODAY
+
+ROLE 2: LEAD DEVELOPER (Building lzurch3r's site)
+├─ Status: ⏳ WAITING FOR THEIR INFO
+├─ What to do: Create GitHub repo, homepage, enable Pages
+├─ Client: lzurch3r (waiting for their topic)
+└─ Timeline: After you hear back
+
+ROLE 3: JUNIOR DEVELOPER (Working on 2 sites)
+├─ Status: ⏳ WAITING FOR INVITATIONS
+├─ What to do: Accept repo access, code subpages
+├─ Junior Dev for: lzurch3r + needs 1 more (not responding)
+└─ Timeline: After repos created
+
+================================================================================
+YOUR GITHUB INFO:
+================================================================================
+
+Username: Crabtree-im
+Profile: https://github.com/Crabtree-im
+Repository to create: wdd130-[lzurch3r'slastname]
+Example: wdd130-smith
+
+================================================================================
+4 URLs YOU'LL NEED FOR SUBMISSION:
+================================================================================
+
+1. Your Service Dog Site (live): https://lzurch3r.github.io/wdd130-crabtree/
+2. lzurch3r's Site (live): https://Crabtree-im.github.io/wdd130-[lastname]/
+3. Your Site Repo: https://github.com/lzurch3r/wdd130-crabtree
+4. Their Site Repo: https://github.com/Crabtree-im/wdd130-[lastname]
+
+================================================================================
+FILES YOU HAVE READY:
+================================================================================
+
+✅ /Users/icrabtree/workspace/WDD130/wwr/service-dog-site-plan.html
+   - Your complete site plan (SHARE THIS with lzurch3r)
+
+✅ /Users/icrabtree/workspace/WDD130/NEXT_STEPS_NOW.md
+   - Detailed next steps guide
+
+✅ /Users/icrabtree/workspace/WDD130/TWO_PERSON_TEAM_PLAN.md
+   - Full workflow for 2-person team
+
+✅ /Users/icrabtree/workspace/WDD130/TEAM_PROJECT_STATUS.md
+   - Team tracking document
+
+================================================================================
+TIMELINE:
+================================================================================
+
+TODAY (Nov 30):
+  [ ] Contact lzurch3r
+  [ ] Send site plan
+  [ ] Ask for their topic
+
+TOMORROW (Dec 1):
+  [ ] Get response
+  [ ] Create both GitHub repos
+  [ ] Add collaborators
+
+WITHIN 2 DAYS (Dec 2-3):
+  [ ] Create homepages
+  [ ] Enable GitHub Pages
+  [ ] Get live URLs
+
+WITHIN 1 WEEK:
+  [ ] Code subpages
+  [ ] Test everything
+
+BY DEADLINE:
+  [ ] Submit report with 4 URLs
+
+================================================================================
+CRITICAL: DON'T FORGET
+================================================================================
+
+✅ Use GitHub Desktop (not browser)
+✅ Pull before work
+✅ Commit after work
+✅ Push to GitHub
+✅ Enable GitHub Pages
+✅ Clear commit messages
+✅ Keep URLs updated
+✅ Don't give client repo access
+
+❌ Don't work on files without pulling first
+❌ Don't skip site plan
+❌ Don't work directly in GitHub website
+❌ Don't forget to push
+❌ Don't give client access
+
+================================================================================
+NEXT ACTION:
+================================================================================
+
+MESSAGE LZURCH3R RIGHT NOW! ⚡
+
+Don't overthink it. Just send:
+"Hey! Team project due. Can you help coordinate? I'm making a Service Dog 
+Law site. Can you build my homepage on GitHub and I'll do yours? What's 
+your site topic? Here's my plan..."
+
+That's it. GO!
+
+================================================================================

@@ -1,0 +1,181 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                    STEP-BY-STEP - START RIGHT NOW                         ║
+║                                                                            ║
+║                      Do these steps in order                              ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+IMPORTANT: The GitHub URLs don't exist yet - you need to CREATE them first.
+This guide will walk you through it step by step.
+
+
+STEP 1: CREATE YOUR FIRST REPOSITORY (5 MIN)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Go to: https://github.com/new
+
+Fill in the form:
+  Repository name: wdd130-zurcher
+  Description: Exercise Habit Builder website
+  Public: YES (check the circle)
+  Add a README file: YES (check the box)
+  
+Click: "Create repository"
+
+You'll see a new page. Copy the HTTPS URL you see (it should look like
+https://github.com/lzurch3r/wdd130-zurcher.git)
+
+
+STEP 2: OPEN GITHUB DESKTOP
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Click: File → Clone Repository
+
+Paste the URL you copied from step 1 into the URL box
+
+Choose where to save it on your computer (Desktop or Documents is fine)
+
+Click: Clone
+
+
+STEP 3: ADD THE HTML FILE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Open VS Code
+
+Go to File → Open Folder
+
+Select the wdd130-zurcher folder you just cloned
+
+Right-click in the folder → New File
+
+Name it: index.html
+
+Open the file: exercise-habit-index.html from the WDD130 folder
+
+Copy ALL the content
+
+Paste it into your new index.html file
+
+Save it (Cmd+S)
+
+
+STEP 4: ADD CSS FILE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Right-click in VS Code file explorer → New Folder
+
+Name it: styles
+
+Right-click in styles folder → New File
+
+Name it: style.css
+
+Open COPY_PASTE_GUIDE.txt (in your WDD130 folder)
+
+Find the CSS code section (Part 4)
+
+Copy ALL the CSS code
+
+Paste it into style.css
+
+Save it
+
+
+STEP 5: COMMIT AND PUSH
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Go back to GitHub Desktop
+
+You should see index.html and style.css showing as "Changes"
+
+In the Summary box at bottom left, type: Add initial homepage
+
+Click: Commit to main
+
+Click: Publish branch (or Push Origin if it appears)
+
+
+STEP 6: ENABLE GITHUB PAGES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Go to: https://github.com/lzurch3r/wdd130-zurcher
+
+Click: Settings (top right)
+
+Click: Pages (left sidebar)
+
+Under "Build and deployment":
+  - Source: Select "Deploy from a branch"
+  - Branch: Select "main"
+  - Folder: Select "/" (root)
+
+Click: Save
+
+Wait 2-3 minutes for GitHub to build your site
+
+
+STEP 7: TEST YOUR SITE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Go to: https://lzurch3r.github.io/wdd130-zurcher/
+
+If it loads and looks like a website, it worked! ✓
+
+If not, wait a few more minutes and try again (GitHub takes 2-3 minutes)
+
+
+STEP 8: REPEAT FOR YOUR SITE (wdd130-crabtree)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Go to: https://github.com/new
+
+Fill in the form:
+  Repository name: wdd130-crabtree
+  Description: Service Dog Law & Support website
+  Public: YES
+  Add a README: YES
+
+Create repository
+
+Repeat steps 2-7 but:
+  - Clone wdd130-crabtree instead
+  - Use service-dog-index.html instead of exercise-habit
+  - Test at: https://crabtree-im.github.io/wdd130-crabtree/
+
+
+AFTER YOU'RE DONE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+You'll have 4 working URLs to submit:
+
+1. https://lzurch3r.github.io/wdd130-zurcher/
+2. https://crabtree-im.github.io/wdd130-crabtree/
+3. https://github.com/lzurch3r/wdd130-zurcher
+4. https://github.com/crabtree-im/wdd130-crabtree
+
+Write a short report describing what you did and submit all 4 URLs to Canvas.
+
+
+HAVING TROUBLE? 
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Check EVERYTHING_YOU_NEED.txt for the troubleshooting section.
+
+
+TIME ESTIMATE: 1-2 hours total
+
+
+NOW START WITH STEP 1!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Go to: https://github.com/new
+
+Create the first repository: wdd130-zurcher
+
+Then follow step 2.
+
+Good luck! 🚀
+

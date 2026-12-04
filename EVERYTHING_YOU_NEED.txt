@@ -1,0 +1,274 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                     EVERYTHING YOU NEED - ALL IN ONE PLACE                 ║
+║                      Week 11: HTML Structure Assignment                    ║
+║                       Ian Crabtree & Lev Zurcher                           ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+YOUR EXACT TASK
+═══════════════════════════════════════════════════════════════════════════
+
+Create 2 GitHub repositories with HTML homepages and submit 4 URLs.
+
+That's it. Everything else is just following the steps.
+
+═══════════════════════════════════════════════════════════════════════════
+YOUR 2 REPOSITORIES (EXACT NAMES)
+═══════════════════════════════════════════════════════════════════════════
+
+1. wdd130-zurcher
+   What: Exercise Habit Builder website (for Lev)
+   Created by: YOU
+   Your GitHub: Crabtree-im
+   Live URL: https://Crabtree-im.github.io/wdd130-zurcher/
+
+2. wdd130-crabtree
+   What: Service Dog Law & Support website (your site)
+   Created by: Lev (or you if he doesn't)
+   His GitHub: lzurch3r
+   Live URL: https://lzurch3r.github.io/wdd130-crabtree/
+
+═══════════════════════════════════════════════════════════════════════════
+YOUR 4 SUBMISSION URLS (COPY THESE AFTER COMPLETION)
+═══════════════════════════════════════════════════════════════════════════
+
+1. https://lzurch3r.github.io/wdd130-crabtree/
+2. https://Crabtree-im.github.io/wdd130-zurcher/
+3. https://github.com/lzurch3r/wdd130-crabtree
+4. https://github.com/Crabtree-im/wdd130-zurcher
+
+═══════════════════════════════════════════════════════════════════════════
+QUICK START (13 STEPS - 1-2 HOURS)
+═══════════════════════════════════════════════════════════════════════════
+
+STEP 1: Create wdd130-zurcher
+   https://github.com/new?repo_name=wdd130-zurcher&public=true
+   
+STEP 2: Create wdd130-crabtree
+   https://github.com/new?repo_name=wdd130-crabtree&public=true
+
+STEP 3: Clone wdd130-zurcher
+   GitHub Desktop → File → Clone Repository → Select wdd130-zurcher
+
+STEP 4: Add Exercise Habit files
+   Create: index.html in root
+   Copy from: /Users/icrabtree/workspace/WDD130/exercise-habit-index.html
+   Create: styles/style.css
+   Copy CSS from: COPY_PASTE_GUIDE.txt (Part 4)
+
+STEP 5: Commit & Push
+   GitHub Desktop → Commit → Push Origin
+
+STEP 6: Enable GitHub Pages for wdd130-zurcher
+   Settings → Pages → Branch: main, Folder: / → Save
+
+STEP 7: Wait 2-3 minutes, verify site is live
+   Visit: https://Crabtree-im.github.io/wdd130-zurcher/
+
+STEP 8: Clone wdd130-crabtree
+   GitHub Desktop → File → Clone Repository → Select wdd130-crabtree
+
+STEP 9: Add Service Dog files
+   Create: index.html in root
+   Copy from: /Users/icrabtree/workspace/WDD130/service-dog-index.html
+   Create: styles/style.css
+   Copy same CSS as before
+
+STEP 10: Commit & Push
+   GitHub Desktop → Commit → Push Origin
+
+STEP 11: Enable GitHub Pages for wdd130-crabtree
+   Settings → Pages → Branch: main, Folder: / → Save
+
+STEP 12: Wait 2-3 minutes, verify site is live
+   Visit: https://lzurch3r.github.io/wdd130-crabtree/
+
+STEP 13: Submit report with 4 URLs
+   Copy URLs from "YOUR 4 SUBMISSION URLS" section above
+   Write report (template in COPY_PASTE_GUIDE.txt - Part 7)
+
+═══════════════════════════════════════════════════════════════════════════
+FILES YOU HAVE READY
+═══════════════════════════════════════════════════════════════════════════
+
+HTML FILES:
+  Exercise Habit: /Users/icrabtree/workspace/WDD130/exercise-habit-index.html
+  Service Dog:    /Users/icrabtree/workspace/WDD130/service-dog-index.html
+
+CSS CODE:
+  → See COPY_PASTE_GUIDE.txt (Part 4)
+  → Copy the entire CSS block into both style.css files
+
+INSTRUCTIONS:
+  Quick Start:        START_HERE_NOW.txt
+  Copy & Paste Ref:   COPY_PASTE_GUIDE.txt ← MOST USEFUL
+  Full Instructions:  FINAL_ACTION_PLAN.md
+  Detailed Setup:     GITHUB_SETUP_AND_SUBMISSION.md
+
+═══════════════════════════════════════════════════════════════════════════
+FILE STRUCTURE AFTER YOU'RE DONE
+═══════════════════════════════════════════════════════════════════════════
+
+wdd130-zurcher/
+├── index.html ........................... (from exercise-habit-index.html)
+├── styles/
+│   └── style.css ........................ (copy CSS from guide)
+└── README.md ............................ (auto-created by GitHub)
+
+wdd130-crabtree/
+├── index.html ........................... (from service-dog-index.html)
+├── styles/
+│   └── style.css ........................ (copy CSS from guide)
+└── README.md ............................ (auto-created by GitHub)
+
+═══════════════════════════════════════════════════════════════════════════
+SUBMISSION TEMPLATE
+═══════════════════════════════════════════════════════════════════════════
+
+WEEK 11 PROGRESS REPORT - HTML STRUCTURE CREATION
+Ian Crabtree - WDD 130 Team Project
+December 2, 2026
+
+TEAM: Ian Crabtree (@Crabtree-im) & Lev Zurcher (@lzurch3r)
+
+CLIENT ROLE: Service Dog Law & Support
+✓ HTML Homepage: CREATED
+✓ GitHub Repository: wdd130-crabtree
+✓ Status: Ready for development
+
+LEAD DEVELOPER ROLE: Exercise Habit Builder
+✓ HTML Homepage: CREATED
+✓ CSS Styling: ADDED
+✓ GitHub Pages: ENABLED
+✓ Repository: wdd130-zurcher
+✓ Status: LIVE AND WORKING
+
+JUNIOR DEVELOPER ROLE: Exercise Habit Subpages
+✓ Waiting for page assignments
+✓ Ready to code when assigned
+
+4 SUBMISSION URLS:
+1. https://lzurch3r.github.io/wdd130-crabtree/
+2. https://Crabtree-im.github.io/wdd130-zurcher/
+3. https://github.com/lzurch3r/wdd130-crabtree
+4. https://github.com/Crabtree-im/wdd130-zurcher
+
+═══════════════════════════════════════════════════════════════════════════
+WHAT EACH HOMEPAGE HAS
+═══════════════════════════════════════════════════════════════════════════
+
+EXERCISE HABIT HOMEPAGE (wdd130-zurcher):
+✓ Header with logo and navigation menu (6 links)
+✓ Hero section with "Start Small, Build Big" title
+✓ Call-to-action button "Start Now"
+✓ 3 feature cards (Beginner-Friendly, Routines, Tips)
+✓ Info section explaining the site
+✓ Footer with links and social media
+✓ Responsive design for mobile/tablet/desktop
+✓ Professional styling with blue theme
+
+SERVICE DOG HOMEPAGE (wdd130-crabtree):
+✓ Header with logo and navigation menu (6 links)
+✓ Hero section with "Know Your Rights" title
+✓ Call-to-action button "Explore Laws"
+✓ 3 feature cards (Laws & Rights, Stories, Life Cycle Guide)
+✓ Info section explaining the site
+✓ Footer with links and social media
+✓ Responsive design for mobile/tablet/desktop
+✓ Professional styling with blue theme
+
+═══════════════════════════════════════════════════════════════════════════
+TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════════════
+
+GITHUB PAGES NOT WORKING:
+→ Make sure you have index.html in root directory
+→ Wait full 3-5 minutes after enabling Pages
+→ Refresh browser (Ctrl+Shift+R or Cmd+Shift+R)
+→ Check Settings → Pages to see the status
+
+FILES NOT SHOWING:
+→ Make sure you committed and pushed
+→ GitHub Desktop should show no pending changes
+→ Refresh GitHub website
+
+SITE LOOKS BROKEN:
+→ Check that styles/style.css exists
+→ Verify CSS is complete (not truncated)
+→ Open browser console (F12) to check for errors
+
+CLONE NOT WORKING:
+→ Make sure you're logged into GitHub Desktop
+→ Try a different location on your computer
+→ Make sure repository name is exactly correct
+
+═══════════════════════════════════════════════════════════════════════════
+TIMING
+═══════════════════════════════════════════════════════════════════════════
+
+Create repos:              10 minutes
+Clone both:               10 minutes
+Add files & folders:      10 minutes
+Copy HTML & CSS:          10 minutes
+Commit & Push both:       10 minutes
+Enable Pages both:        10 minutes
+Wait & verify:            10 minutes
+Write report:             10 minutes
+─────────────────────────
+TOTAL:                    1-2 hours
+
+═══════════════════════════════════════════════════════════════════════════
+SUCCESS CRITERIA
+═══════════════════════════════════════════════════════════════════════════
+
+You'll know you're done when:
+
+✓ wdd130-zurcher repo exists on GitHub
+✓ wdd130-crabtree repo exists on GitHub
+✓ Both have index.html files
+✓ Both have styles/style.css files
+✓ Both show "GitHub Pages enabled" in Settings
+✓ https://Crabtree-im.github.io/wdd130-zurcher/ loads
+✓ https://lzurch3r.github.io/wdd130-crabtree/ loads
+✓ Both sites display homepage with:
+  - Header and navigation
+  - Hero section
+  - Feature cards
+  - Footer
+✓ You can submit all 4 URLs
+✓ Your report is written
+
+═══════════════════════════════════════════════════════════════════════════
+FINAL CHECKLIST
+═══════════════════════════════════════════════════════════════════════════
+
+BEFORE SUBMITTING:
+
+☐ wdd130-zurcher repo created
+☐ wdd130-crabtree repo created
+☐ Both cloned to computer
+☐ index.html added to both
+☐ styles/style.css added to both
+☐ CSS code complete in both files
+☐ Both committed and pushed
+☐ GitHub Pages enabled on both
+☐ Both live URLs work
+☐ Both sites display correctly
+☐ All 4 URLs verified
+☐ Submission report written
+☐ Submitted to Canvas
+
+═══════════════════════════════════════════════════════════════════════════
+YOU'RE READY TO START!
+═══════════════════════════════════════════════════════════════════════════
+
+Next step: 
+1. Read COPY_PASTE_GUIDE.txt (most useful)
+2. Open https://github.com/new
+3. Create wdd130-zurcher
+4. Follow the 13 steps above
+
+Questions? Read FINAL_ACTION_PLAN.md
+
+YOU'VE GOT THIS! 🚀 Get those points!
+
+═══════════════════════════════════════════════════════════════════════════

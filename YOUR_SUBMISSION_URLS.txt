@@ -1,0 +1,99 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                      YOUR 4 SUBMISSION URLs                               ║
+║                                                                            ║
+║                      GitHub Username: crabtree-im                         ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+SUBMIT THESE 4 URLs TO CANVAS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+1️⃣  LIVE SITE - Exercise Habit Builder (Lev Zurcher's site)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+https://lzurch3r.github.io/wdd130-zurcher/
+
+
+2️⃣  LIVE SITE - Service Dog Law & Support (Your site)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+https://crabtree-im.github.io/wdd130-crabtree/
+
+
+3️⃣  GITHUB REPOSITORY - Exercise Habit Builder (Lev Zurcher's repo)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+https://github.com/lzurch3r/wdd130-zurcher
+
+
+4️⃣  GITHUB REPOSITORY - Service Dog Law & Support (Your repo)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+https://github.com/crabtree-im/wdd130-crabtree
+
+
+════════════════════════════════════════════════════════════════════════════
+
+
+QUICK COPY/PASTE FOR CANVAS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Exercise Habit (Live):    https://lzurch3r.github.io/wdd130-zurcher/
+Service Dog (Live):       https://crabtree-im.github.io/wdd130-crabtree/
+Exercise Habit (Repo):    https://github.com/lzurch3r/wdd130-zurcher
+Service Dog (Repo):       https://github.com/crabtree-im/wdd130-crabtree
+
+
+════════════════════════════════════════════════════════════════════════════
+
+
+ABOUT YOUR SUBMISSION:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ GitHub Username: crabtree-im
+✓ Your Repository: wdd130-crabtree
+✓ Lev's Repository: wdd130-zurcher
+
+✓ Your Live Site: https://crabtree-im.github.io/wdd130-crabtree/
+✓ Lev's Live Site: https://lzurch3r.github.io/wdd130-zurcher/
+
+
+WHAT TO INCLUDE IN YOUR SUBMISSION REPORT:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Write a short report that includes:
+
+1. The 4 URLs listed above
+
+2. A brief description of what you accomplished:
+   - Created two GitHub repositories
+   - Added professional HTML homepages to both
+   - Configured GitHub Pages for both sites
+   - Both sites are now live and accessible
+
+3. What changes you made:
+   - For wdd130-zurcher: Created homepage for Exercise Habit Builder website
+   - For wdd130-crabtree: Created homepage for Service Dog Law & Support website
+
+4. Team members:
+   - Lead Developer for your site: Lev Zurcher (lzurch3r)
+   - Junior Developer working with you: Yourself
+   - Your role with Lev: Junior Developer + Lead Developer
+
+
+════════════════════════════════════════════════════════════════════════════
+
+
+VERIFY BEFORE SUBMITTING:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Click each live URL to make sure the site loads
+✓ Verify each GitHub repository exists and is public
+✓ Check that both repositories have index.html in the root directory
+✓ Make sure the README files have the GitHub Pages URLs listed
+
+Ready to submit! 🚀
+

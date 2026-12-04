@@ -1,0 +1,154 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                 WEEK 11 ASSIGNMENT - READY TO EXECUTE                     ║
+║                                                                            ║
+║                      All Preparation Complete ✓                           ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+YOUR SITUATION:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ You're working with Lev Zurcher (lzurch3r)
+✓ Other team members not responding
+✓ You need to submit 4 URLs to get your points
+✓ Assignment due: This week
+✓ Time needed: 1-2 hours
+
+
+WHAT'S READY IN YOUR WORKSPACE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+HTML HOMEPAGE FILES (Ready to use):
+  ✓ exercise-habit-index.html ............. Lev's Exercise site homepage
+  ✓ service-dog-index.html ............... Your Service Dog site homepage
+
+EXECUTION GUIDES (Choose one):
+  ✓ EXECUTE_NOW.txt ...................... 8 quick steps (START HERE!)
+  ✓ COPY_PASTE_GUIDE.txt ................. All code ready to copy/paste
+  ✓ EVERYTHING_YOU_NEED.txt .............. Complete guide + troubleshooting
+  ✓ FINAL_ACTION_PLAN.md ................. Detailed 13-step walkthrough
+  ✓ START_HERE_NOW.txt ................... Quick reference
+
+REFERENCE & TRACKING:
+  ✓ FILES_AND_LOCATIONS.txt .............. This file - what everything is
+  ✓ QUICK_ACTION_CHECKLIST.md ............ Checkbox format to track progress
+
+
+NEXT STEPS (Do This Now):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1: READ
+  → Open: EXECUTE_NOW.txt
+  → It has the 8 steps you need to follow
+  → Estimated time: 1-2 hours total
+
+STEP 2: EXECUTE (8 Simple Steps)
+  → Create wdd130-zurcher repository
+  → Clone it, add exercise-habit-index.html as index.html
+  → Add CSS file
+  → Commit and push
+  → Enable GitHub Pages
+  → Wait 2-3 minutes
+  → Test the live site
+  → Repeat for wdd130-crabtree with service-dog-index.html
+
+STEP 3: SUBMIT
+  → Copy the 4 URLs from your live sites and repositories
+  → Write submission report (template in COPY_PASTE_GUIDE.txt)
+  → Submit to Canvas
+
+
+THE 4 URLS YOU'LL SUBMIT:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+After completing steps above:
+
+1. Live Site (Zurcher):   https://lzurch3r.github.io/wdd130-zurcher/
+2. Live Site (Crabtree):  https://[your-username].github.io/wdd130-crabtree/
+3. Repo (Zurcher):        https://github.com/lzurch3r/wdd130-zurcher
+4. Repo (Crabtree):       https://github.com/[your-username]/wdd130-crabtree
+
+
+KEY INFORMATION:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GITHUB USERNAMES:
+  • Lev (Exercise site): lzurch3r
+  • You (Service Dog site): [your GitHub username]
+
+REPOSITORY NAMES (EXACT):
+  • wdd130-zurcher
+  • wdd130-crabtree
+
+FILE NAMES (EXACT):
+  • index.html (in root directory)
+  • styles/style.css (in styles folder)
+
+GITHUB PAGES:
+  • After enabling, wait 2-3 minutes for GitHub to build
+  • Site will appear at: https://[username].github.io/[repo-name]/
+
+
+IF YOU GET STUCK:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Need help with...          Check this file...
+─────────────────────────────────────────────────────────────────────────
+  Quick reference          → START_HERE_NOW.txt
+  Copy/paste code          → COPY_PASTE_GUIDE.txt
+  Troubleshooting          → EVERYTHING_YOU_NEED.txt
+  Detailed walkthrough     → FINAL_ACTION_PLAN.md
+  Tracking progress        → QUICK_ACTION_CHECKLIST.md
+  File locations           → FILES_AND_LOCATIONS.txt
+
+
+TIMELINE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Task                              Time
+─────────────────────────────────────────────────────────────────────────
+Create both repositories          10 min
+Clone both repositories           10 min
+Add HTML and CSS files            10 min
+Commit and push both              10 min
+Enable GitHub Pages               10 min
+Test both live sites              10 min
+Write submission report           10 min
+─────────────────────────────────────────────────────────────────────────
+TOTAL TIME: 1-2 hours to complete everything
+
+
+YOU HAVE EVERYTHING:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ HTML homepage files (professional quality)
+✓ CSS code (ready to copy/paste)
+✓ Step-by-step guides (multiple formats)
+✓ Repository names (pre-determined)
+✓ 4 submission URLs (pre-formatted)
+✓ Submission templates (ready to fill in)
+✓ Troubleshooting guide (for when you need help)
+✓ Success checklist (to track progress)
+
+
+START HERE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Right now, open this file:
+  
+  → EXECUTE_NOW.txt
+
+Follow the 8 steps in that file. That's all you need to do.
+
+You'll have your assignment submitted in 1-2 hours with all 4 URLs.
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                      LET'S GET YOUR POINTS! 🚀                            ║
+║                                                                            ║
+║                    Open EXECUTE_NOW.txt and start                         ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝

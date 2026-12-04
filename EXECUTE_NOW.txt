@@ -1,0 +1,173 @@
+================================================================================
+WEEK 11 HTML ASSIGNMENT - EXECUTE NOW
+================================================================================
+
+STATUS: ALL PREPARATION COMPLETE ✓
+Your HTML files are ready. This document tells you exactly what to do next.
+
+================================================================================
+WHAT YOU NEED TO CREATE
+================================================================================
+
+REPOSITORY 1: wdd130-zurcher
+- Purpose: Exercise Habit Builder website (Lev Zurcher's site)
+- HTML File: /Users/icrabtree/workspace/WDD130/exercise-habit-index.html
+- Link: https://github.com/new
+
+REPOSITORY 2: wdd130-crabtree
+- Purpose: Service Dog Law & Support website (Your site)
+- HTML File: /Users/icrabtree/workspace/WDD130/service-dog-index.html
+- Link: https://github.com/new
+
+================================================================================
+4 SUBMISSION URLs YOU'LL PROVIDE
+================================================================================
+
+After completing steps below, you'll submit:
+
+1. Live site (Zurcher):   https://lzurch3r.github.io/wdd130-zurcher/
+2. Live site (Crabtree):  https://crabtree-im.github.io/wdd130-crabtree/
+3. Repo (Zurcher):        https://github.com/lzurch3r/wdd130-zurcher
+4. Repo (Crabtree):       https://github.com/crabtree-im/wdd130-crabtree
+
+================================================================================
+QUICK EXECUTION STEPS (1-2 HOURS TOTAL)
+================================================================================
+
+STEP 1: CREATE FIRST REPOSITORY (wdd130-zurcher) - 5 MIN
+[ ] Go to https://github.com/new
+[ ] Name: wdd130-zurcher
+[ ] Public: YES
+[ ] Add README: YES
+[ ] Create Repository
+[ ] Copy the HTTPS clone URL
+
+STEP 2: CLONE WITH GITHUB DESKTOP - 5 MIN
+[ ] Open GitHub Desktop
+[ ] File → Clone Repository
+[ ] Paste the URL from step 1
+[ ] Choose local folder
+[ ] Click Clone
+
+STEP 3: ADD THE EXERCISE HABIT HTML - 5 MIN
+[ ] Open the cloned folder in VS Code
+[ ] Copy contents of: exercise-habit-index.html
+[ ] Create new file: index.html (in root directory)
+[ ] Paste the HTML
+[ ] Save it
+
+STEP 4: ADD CSS FILE - 5 MIN
+[ ] In same folder, create new folder: styles
+[ ] In styles folder, create: style.css
+[ ] Copy the CSS code from COPY_PASTE_GUIDE.txt (Part 4)
+[ ] Save it
+
+STEP 5: COMMIT AND PUSH - 5 MIN
+[ ] GitHub Desktop shows changes
+[ ] Summary: "Add initial homepage"
+[ ] Commit to main
+[ ] Push Origin
+
+STEP 6: ENABLE GITHUB PAGES - 5 MIN
+[ ] Go to https://github.com/lzurch3r/wdd130-zurcher
+[ ] Settings → Pages (left menu)
+[ ] Source: Deploy from a branch
+[ ] Branch: main
+[ ] Folder: / (root)
+[ ] Save
+[ ] Wait 2-3 minutes for GitHub to build
+
+STEP 7: TEST THE LIVE SITE - 5 MIN
+[ ] Visit: https://lzurch3r.github.io/wdd130-zurcher/
+[ ] Verify it loads and looks correct
+
+STEP 8: REPEAT FOR wdd130-crabtree - 5 MIN
+[ ] Go to https://github.com/new
+[ ] Name: wdd130-crabtree
+[ ] Public: YES
+[ ] Add README: YES
+[ ] Create Repository
+[ ] Clone with GitHub Desktop
+[ ] Add index.html (copy from service-dog-index.html)
+[ ] Add styles/style.css (same CSS code)
+[ ] Commit and push
+[ ] Enable GitHub Pages
+[ ] Wait 2-3 minutes
+[ ] Test: https://[your-username].github.io/wdd130-crabtree/
+
+================================================================================
+REFERENCE DOCUMENTS IN THIS FOLDER
+================================================================================
+
+For detailed help with any step:
+
+✓ COPY_PASTE_GUIDE.txt
+  - Has all CSS code ready to copy/paste
+  - Quick reference for all commands
+  - Submission template
+
+✓ EVERYTHING_YOU_NEED.txt
+  - Comprehensive guide with troubleshooting
+  - All details in one place
+  - Success checklist
+
+✓ FINAL_ACTION_PLAN.md
+  - Detailed 13-step walkthrough
+  - Timing for each step
+  - File structure diagrams
+
+✓ START_HERE_NOW.txt
+  - Quick reference with repository names
+  - 4 submission URLs
+  - Basic steps
+
+================================================================================
+HTML FILES READY TO USE
+================================================================================
+
+✓ exercise-habit-index.html (4.2 KB)
+  - Professional homepage for Exercise Habit Builder
+  - Header, nav, hero section, 3 feature cards, footer
+  - Ready to rename to index.html and use
+
+✓ service-dog-index.html (4.0 KB)
+  - Professional homepage for Service Dog site
+  - Same professional structure
+  - Ready to rename to index.html and use
+
+================================================================================
+IMPORTANT REMINDERS
+================================================================================
+
+1. GitHub Usernames:
+   - Lev (Exercise site): lzurch3r
+   - You (Service Dog site): [your GitHub username]
+
+2. Repository Names (EXACT):
+   - wdd130-zurcher (lowercase, hyphen, no spaces)
+   - wdd130-crabtree (lowercase, hyphen, no spaces)
+
+3. File Names (EXACT):
+   - index.html (lowercase)
+   - styles/style.css (in styles folder)
+
+4. GitHub Pages:
+   - After enabling, wait 2-3 minutes for GitHub to build
+   - Site URL: https://[username].github.io/[repo-name]/
+   - Use HTTPS not HTTP
+
+5. Submission:
+   - 4 URLs: 2 live sites + 2 GitHub repos
+   - Use provided submission template
+   - Include what you changed in each site
+
+================================================================================
+YOU'RE READY TO GO
+================================================================================
+
+Everything is prepared. No coding needed - just follow the steps above.
+Timeline: 1-2 hours to complete everything and get your points.
+
+Questions? Check EVERYTHING_YOU_NEED.txt for troubleshooting section.
+
+Good luck! 🚀

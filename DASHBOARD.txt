@@ -1,0 +1,201 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║              WEEK 11 HTML ASSIGNMENT - EXECUTION DASHBOARD                ║
+║                                                                            ║
+║                      ✓ 100% READY TO EXECUTE ✓                           ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+┌─ CURRENT STATUS ─────────────────────────────────────────────────────────┐
+│                                                                           │
+│  Team:            Ian Crabtree + Lev Zurcher (lzurch3r)                 │
+│  Assignment:      Week 11 HTML Structure Creation                       │
+│  Status:          ALL PREPARATION COMPLETE - READY TO EXECUTE           │
+│  Estimated Time:  1-2 hours to completion                               │
+│  Deadline:        This week                                             │
+│                                                                           │
+│  Deliverable:     4 GitHub URLs (2 live sites + 2 repositories)         │
+│                                                                           │
+└───────────────────────────────────────────────────────────────────────────┘
+
+
+┌─ QUICK START (3 STEPS) ───────────────────────────────────────────────────┐
+│                                                                           │
+│  1. Open:    EXECUTE_NOW.txt (in this folder)                           │
+│  2. Follow:  The 8 simple steps listed there                            │
+│  3. Submit:  The 4 URLs to Canvas when done                             │
+│                                                                           │
+│              Time needed: 1-2 hours total                               │
+│                                                                           │
+└───────────────────────────────────────────────────────────────────────────┘
+
+
+┌─ FILES YOU'LL USE ────────────────────────────────────────────────────────┐
+│                                                                           │
+│  EXECUTION GUIDES (Choose One):                                         │
+│  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ │
+│                                                                           │
+│  📄 EXECUTE_NOW.txt (5.6 KB)                                            │
+│     ├─ 8 quick steps to complete                                       │
+│     ├─ Timing: 5-10 min per step                                       │
+│     ├─ Exact repository names                                          │
+│     └─ START WITH THIS ONE! ✓                                          │
+│                                                                           │
+│  📄 COPY_PASTE_GUIDE.txt (11 KB)                                        │
+│     ├─ All CSS code ready to copy/paste                                │
+│     ├─ Repository URLs pre-filled                                      │
+│     ├─ Submission template                                             │
+│     └─ Use if you need quick reference                                 │
+│                                                                           │
+│  📄 EVERYTHING_YOU_NEED.txt (14 KB)                                     │
+│     ├─ Comprehensive all-in-one guide                                  │
+│     ├─ Troubleshooting section                                         │
+│     ├─ Success checklist                                               │
+│     └─ Use if something goes wrong                                     │
+│                                                                           │
+│  REFERENCE FILES:                                                       │
+│  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ │
+│                                                                           │
+│  📄 READY_TO_GO.txt ................... Overview of everything          │
+│  📄 FILES_AND_LOCATIONS.txt ........... What each file does             │
+│  📄 START_HERE_NOW.txt ............... Quick reference                 │
+│  📄 QUICK_ACTION_CHECKLIST.md ........ Checkbox tracker               │
+│  📄 FINAL_ACTION_PLAN.md ............. Detailed 13-step guide          │
+│                                                                           │
+│  HTML HOMEPAGE FILES (Ready to Use):                                    │
+│  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ │
+│                                                                           │
+│  🌐 exercise-habit-index.html (4.2 KB)                                  │
+│     ├─ Repository: wdd130-zurcher                                      │
+│     ├─ Site: Exercise Habit Builder                                    │
+│     ├─ Owner: Lev Zurcher (lzurch3r)                                   │
+│     └─ Action: Copy → Rename to index.html → Place in repo root       │
+│                                                                           │
+│  🌐 service-dog-index.html (4.0 KB)                                     │
+│     ├─ Repository: wdd130-crabtree                                     │
+│     ├─ Site: Service Dog Law & Support                                 │
+│     ├─ Owner: You (Ian Crabtree)                                       │
+│     └─ Action: Copy → Rename to index.html → Place in repo root       │
+│                                                                           │
+└───────────────────────────────────────────────────────────────────────────┘
+
+
+┌─ 8 STEPS TO COMPLETION ──────────────────────────────────────────────────┐
+│                                                                           │
+│  STEP 1: CREATE REPOSITORY (wdd130-zurcher)                             │
+│  Time: 5 min  │  Action: https://github.com/new                        │
+│               │            Name: wdd130-zurcher, Public, Add README    │
+│                                                                           │
+│  STEP 2: CLONE WITH GITHUB DESKTOP                                      │
+│  Time: 5 min  │  Action: File → Clone Repository → Select local folder │
+│                                                                           │
+│  STEP 3: ADD EXERCISE HABIT HTML FILE                                   │
+│  Time: 5 min  │  Action: Copy exercise-habit-index.html                │
+│               │          Rename to index.html                          │
+│               │          Place in root directory                       │
+│                                                                           │
+│  STEP 4: ADD CSS FILE                                                   │
+│  Time: 5 min  │  Action: Create styles/style.css                       │
+│               │          Copy CSS from COPY_PASTE_GUIDE.txt (Part 4)   │
+│                                                                           │
+│  STEP 5: COMMIT AND PUSH                                                │
+│  Time: 5 min  │  Action: GitHub Desktop → "Add initial homepage"      │
+│               │          Commit → Push Origin                          │
+│                                                                           │
+│  STEP 6: ENABLE GITHUB PAGES                                            │
+│  Time: 5 min  │  Action: GitHub Settings → Pages                      │
+│               │          Branch: main, Folder: /                       │
+│               │          Wait 2-3 minutes for build                    │
+│                                                                           │
+│  STEP 7: TEST LIVE SITE                                                 │
+│  Time: 5 min  │  Action: Visit https://lzurch3r.github.io/            │
+│               │          wdd130-zurcher/                              │
+│               │          Verify it loads correctly                     │
+│                                                                           │
+│  STEP 8: REPEAT FOR wdd130-crabtree                                      │
+│  Time: 10 min │  Action: Repeat steps 1-7 with:                        │
+│               │          Repository: wdd130-crabtree                   │
+│               │          HTML: service-dog-index.html                  │
+│               │          GitHub: [your-username]                       │
+│                                                                           │
+│  ────────────────────────────────────────────────────────────────────── │
+│  TOTAL TIME: 60-90 minutes to full completion                           │
+│                                                                           │
+└───────────────────────────────────────────────────────────────────────────┘
+
+
+┌─ 4 SUBMISSION URLs ──────────────────────────────────────────────────────┐
+│                                                                           │
+│  After completing all steps, you'll have:                               │
+│                                                                           │
+│  1. Live Site (Zurcher):                                                │
+│     https://lzurch3r.github.io/wdd130-zurcher/                         │
+│                                                                           │
+│  2. Live Site (Crabtree):                                               │
+│     https://[your-username].github.io/wdd130-crabtree/                 │
+│                                                                           │
+│  3. GitHub Repo (Zurcher):                                              │
+│     https://github.com/lzurch3r/wdd130-zurcher                         │
+│                                                                           │
+│  4. GitHub Repo (Crabtree):                                             │
+│     https://github.com/[your-username]/wdd130-crabtree                 │
+│                                                                           │
+│  (Replace [your-username] with your GitHub username)                    │
+│                                                                           │
+└───────────────────────────────────────────────────────────────────────────┘
+
+
+┌─ WHAT YOU HAVE ──────────────────────────────────────────────────────────┐
+│                                                                           │
+│  ✓ Professional HTML homepage files (ready to use)                      │
+│  ✓ CSS code (ready to copy/paste)                                       │
+│  ✓ Step-by-step execution guides (multiple formats)                     │
+│  ✓ Repository names (pre-determined)                                    │
+│  ✓ Submission URLs (pre-formatted)                                      │
+│  ✓ Submission templates (ready to fill in)                              │
+│  ✓ Troubleshooting help (for common issues)                             │
+│  ✓ Progress checklist (to track your work)                              │
+│                                                                           │
+│  NOTHING ELSE NEEDED - YOU'RE READY TO GO!                              │
+│                                                                           │
+└───────────────────────────────────────────────────────────────────────────┘
+
+
+┌─ IMPORTANT DETAILS ──────────────────────────────────────────────────────┐
+│                                                                           │
+│  GITHUB USERNAMES:                                                      │
+│    • Lev (Exercise Habit site): lzurch3r                                │
+│    • You (Service Dog site): [your GitHub username]                     │
+│                                                                           │
+│  REPOSITORY NAMES (EXACT - lowercase, with hyphen):                     │
+│    • wdd130-zurcher                                                     │
+│    • wdd130-crabtree                                                    │
+│                                                                           │
+│  FILE NAMES (EXACT - lowercase):                                        │
+│    • index.html (in root directory)                                     │
+│    • styles/style.css (in styles folder)                                │
+│                                                                           │
+│  GITHUB PAGES SETTINGS:                                                 │
+│    • Branch: main                                                       │
+│    • Folder: / (root)                                                   │
+│    • Wait 2-3 minutes after enabling                                    │
+│                                                                           │
+│  URLS USE HTTPS (not HTTP):                                             │
+│    • https://[username].github.io/[repo-name]/                          │
+│                                                                           │
+└───────────────────────────────────────────────────────────────────────────┘
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                      OPEN THIS FILE NOW:                                  ║
+║                                                                            ║
+║                      ⟹  EXECUTE_NOW.txt  ⟸                              ║
+║                                                                            ║
+║                    Follow the 8 steps inside it.                          ║
+║                 You'll have your assignment done in 1-2 hours.            ║
+║                                                                            ║
+║                      LET'S GET THOSE POINTS! 🚀                           ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝

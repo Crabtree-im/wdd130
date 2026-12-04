@@ -1,0 +1,210 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                        SUBMISSION GUIDE - READY NOW!                      ║
+║                                                                            ║
+║              Week 11 HTML Structure Assignment Completion                 ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+
+WHAT YOU'VE COMPLETED:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Created wdd130-crabtree repository (Service Dog site)
+✅ Created wdd130-zurcher repository (Exercise Habit site)
+✅ Added professional HTML to both homepages
+✅ Added complete CSS styling to both
+✅ Enabled GitHub Pages on both
+✅ Both sites are LIVE and working
+✅ Shared repos with team (Lev has access to your site)
+
+
+YOUR 4 SUBMISSION URLs:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Copy these 4 URLs into Canvas:
+
+1. https://Crabtree-im.github.io/wdd130-crabtree/
+2. https://Crabtree-im.github.io/wdd130-zurcher/
+3. https://github.com/Crabtree-im/wdd130-crabtree
+4. https://github.com/Crabtree-im/wdd130-zurcher
+
+
+STEP-BY-STEP SUBMISSION:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1: GO TO CANVAS
+   Go to your WDD 130 course in Canvas
+
+STEP 2: FIND THE ASSIGNMENT
+   Look for: "Client / Developer Team Project - HTML" or "Week 11"
+   (Check under Assignments or Modules)
+
+STEP 3: OPEN THE ASSIGNMENT
+   Click on it to open the submission page
+
+STEP 4: WRITE YOUR REPORT
+   In the text box, paste this report (modify as needed):
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SUBMISSION REPORT CONTENT:
+
+Title: Week 11 HTML Structure - Team Project
+
+This week I completed the HTML structure for two websites using GitHub and 
+GitHub Pages:
+
+1. Service Dog Law & Support (wdd130-crabtree)
+   - Professional homepage with responsive design
+   - Header with navigation menu
+   - Hero section with call-to-action button
+   - 3 feature cards
+   - Information section and footer
+   - Live at: https://Crabtree-im.github.io/wdd130-crabtree/
+
+2. Exercise Habit Builder (wdd130-zurcher)
+   - Professional homepage for Exercise Habit site
+   - Same professional structure and design
+   - Fully responsive and mobile-friendly
+   - Live at: https://Crabtree-im.github.io/wdd130-zurcher/
+
+Both sites include:
+- Semantic HTML5 structure
+- Complete CSS styling with gradient design
+- Mobile-responsive layouts
+- Professional typography and spacing
+- Smooth hover effects and transitions
+- GitHub Pages deployment
+
+Team Information:
+- Lead Developer for my Service Dog site: Lev Zurcher (lzurch3r)
+- I am Lead Developer for Exercise Habit site (Lev is client)
+- Junior Developer for Landon's site: wdd130-lopez
+- Team members: Lev Zurcher, Landon (LandonLHL)
+
+GitHub Repositories:
+1. wdd130-crabtree: https://github.com/Crabtree-im/wdd130-crabtree
+2. wdd130-zurcher: https://github.com/Crabtree-im/wdd130-zurcher
+
+Live Websites:
+1. Service Dog: https://Crabtree-im.github.io/wdd130-crabtree/
+2. Exercise Habit: https://Crabtree-im.github.io/wdd130-zurcher/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 5: ADD THE 4 URLs
+   After your report, add this section:
+
+SUBMISSION URLs:
+1. https://Crabtree-im.github.io/wdd130-crabtree/
+2. https://Crabtree-im.github.io/wdd130-zurcher/
+3. https://github.com/Crabtree-im/wdd130-crabtree
+4. https://github.com/Crabtree-im/wdd130-zurcher
+
+STEP 6: VERIFY THE LINKS
+   Before submitting:
+   - Click each URL to make sure they work
+   - Verify you see the homepage on each live site
+   - Verify GitHub repos are public
+
+STEP 7: CLICK SUBMIT
+   Click "Submit" button to turn in the assignment
+
+
+VERIFY BEFORE SUBMITTING:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Click this link - should see website:
+  https://Crabtree-im.github.io/wdd130-crabtree/
+
+✓ Click this link - should see website:
+  https://Crabtree-im.github.io/wdd130-zurcher/
+
+✓ Click this link - should see GitHub repo:
+  https://github.com/Crabtree-im/wdd130-crabtree
+
+✓ Click this link - should see GitHub repo:
+  https://github.com/Crabtree-im/wdd130-zurcher
+
+If all 4 links work, you're ready to submit!
+
+
+WHAT SHOULD APPEAR:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+On the live sites, you should see:
+  ✓ Purple/blue gradient header
+  ✓ "Welcome to [Site Name]" hero section
+  ✓ Three feature cards with titles and descriptions
+  ✓ Information section
+  ✓ Footer with social media links
+  ✓ Professional styling and layout
+  ✓ Responsive design (looks good on mobile too)
+
+On the GitHub repos, you should see:
+  ✓ index.html file
+  ✓ styles/style.css file
+  ✓ README.md file
+  ✓ Code history showing commits
+
+
+QUICK CHECKLIST:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Before you submit:
+
+[ ] Written your report
+[ ] Collected all 4 URLs
+[ ] Clicked each link to verify they work
+[ ] Verified sites look good (header, hero, cards, footer visible)
+[ ] Verified GitHub repos are public
+[ ] Pasted everything into Canvas
+[ ] Double-checked for typos in URLs
+[ ] Clicked Submit button
+
+
+AFTER YOU SUBMIT:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ You'll see "Assignment submitted" in Canvas
+✓ Your points will be recorded
+✓ You can now focus on other assignments
+✓ Lev can start working on your Service Dog site
+✓ You can start working on Landon's site
+
+
+TROUBLESHOOTING:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+If a link doesn't work:
+  - Wait a few minutes (GitHub sometimes takes time to update)
+  - Refresh the page
+  - Check the URL is exactly correct
+  - Try a different browser
+
+If you can't find Canvas assignment:
+  - Check your course modules
+  - Look in Assignments section
+  - Search for "Week 11" or "HTML"
+
+
+QUESTIONS?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Check these files for help:
+  - TEAM_4_COMPLETE_STRUCTURE.txt
+  - REPOS_CREATED_AND_READY.txt
+  - COPY_PASTE_GUIDE.txt
+
+
+╔════════════════════════════════════════════════════════════════════════════╗
+║                                                                            ║
+║                    YOU'RE READY TO SUBMIT! ✅                             ║
+║                                                                            ║
+║              Copy the 4 URLs above into Canvas right now.                 ║
+║                                                                            ║
+║                      Your assignment is complete! 🎉                      ║
+║                                                                            ║
+╚════════════════════════════════════════════════════════════════════════════╝
+

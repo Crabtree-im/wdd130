@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Dog Law & Support - Site Plan</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+        }
+        
+        header {
+            border-bottom: 4px solid #2c3e50;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            color: #34495e;
+            font-size: 1.8em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-left: 5px solid #3498db;
+            padding-left: 15px;
+        }
+        
+        h3 {
+            color: #2c3e50;
+            font-size: 1.3em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+        
+        .info-box {
+            background: #ecf0f1;
+            padding: 15px;
+            margin: 15px 0;
+            border-left: 4px solid #3498db;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        th, td {
+            border: 1px solid #bdc3c7;
+            padding: 15px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #34495e;
+            color: white;
+            font-weight: bold;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .color-box {
+            display: inline-block;
+            width: 100px;
+            height: 60px;
+            margin: 10px 10px 10px 0;
+            border: 2px solid #bdc3c7;
+            vertical-align: middle;
+        }
+        
+        .color-label {
+            margin-top: 5px;
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+        
+        ul {
+            margin: 15px 0 15px 30px;
+        }
+        
+        li {
+            margin: 8px 0;
+        }
+        
+        .sitemap {
+            background: #f9f9f9;
+            padding: 30px;
+            margin: 20px 0;
+            border: 2px solid #bdc3c7;
+            text-align: center;
+        }
+        
+        .site-structure {
+            display: inline-block;
+            text-align: left;
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        
+        .wireframe-section {
+            margin: 20px 0;
+            padding: 20px;
+            background: #f0f8ff;
+            border-left: 4px solid #3498db;
+        }
+        
+        .wireframe-box {
+            background: white;
+            border: 2px dashed #3498db;
+            padding: 15px;
+            margin: 10px 0;
+            min-height: 50px;
+            font-family: Arial, sans-serif;
+            font-size: 0.9em;
+            color: #666;
+        }
+        
+        .footer-info {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #bdc3c7;
+            font-size: 0.9em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Service Dog Law & Support Website</h1>
+            <h2 style="border: none; margin: 0; padding: 0; color: #666; font-size: 1.2em;">Site Plan & Wireframe</h2>
+            <p style="margin-top: 10px;"><strong>Client:</strong> Ian Crabtree | <strong>Course:</strong> WDD 130</p>
+        </header>
+
+        <section>
+            <h2>Purpose & Audience</h2>
+            
+            <h3>Purpose</h3>
+            <p>To provide comprehensive information about service dog laws, regulations, and practical guidance for people working with service dogs. The site will share real experiences and encounters, offer educational content about service dog rights and responsibilities, and serve as a resource for those navigating the life cycle of service dog ownership and handling.</p>
+            
+            <h3>Target Audience</h3>
+            <p>Our primary audience includes:</p>
+            <ul>
+                <li><strong>Service dog handlers:</strong> People who currently work with or rely on service dogs</li>
+                <li><strong>Prospective handlers:</strong> Those considering getting a service dog</li>
+                <li><strong>Service dog trainers:</strong> Professionals who train and certify service dogs</li>
+                <li><strong>Legal professionals:</strong> Lawyers and advocates working with service dog rights</li>
+                <li><strong>General public:</strong> People wanting to understand service dog laws and etiquette</li>
+                <li><strong>Family & caregivers:</strong> People supporting service dog handlers</li>
+            </ul>
+            
+            <div class="info-box">
+                <strong>Audience Needs:</strong> Clear, accessible information about laws, real-world experiences, training guidance, and practical advice for living with service dogs.
+            </div>
+        </section>
+
+        <section>
+            <h2>Branding</h2>
+            
+            <h3>Site Logo / Name</h3>
+            <p><strong>Service Dog Law & Support</strong></p>
+            <p><em>Tagline: "Know Your Rights. Live Confidently."</em></p>
+            
+            <h3>Brand Colors</h3>
+            <table>
+                <tr>
+                    <th>Color Name</th>
+                    <th>Hex Code</th>
+                    <th>Use</th>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="color-box" style="background-color: #2c3e50;"></div>
+                        <div class="color-label">Navy Blue (Primary)</div>
+                    </td>
+                    <td>#2c3e50</td>
+                    <td>Headers, navigation, main text</td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="color-box" style="background-color: #3498db;"></div>
+                        <div class="color-label">Sky Blue (Accent 1)</div>
+                    </td>
+                    <td>#3498db</td>
+                    <td>Links, buttons, highlights</td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="color-box" style="background-color: #e74c3c;"></div>
+                        <div class="color-label">Red (Accent 2)</div>
+                    </td>
+                    <td>#e74c3c</td>
+                    <td>Important alerts, call-to-action</td>
+                </tr>
+                <tr>
+                    <td>
+                        <div class="color-box" style="background-color: #ecf0f1;"></div>
+                        <div class="color-label">Light Gray (Background)</div>
+                    </td>
+                    <td>#ecf0f1</td>
+                    <td>Boxes, sections, backgrounds</td>
+                </tr>
+            </table>
+            
+            <h3>Typography</h3>
+            <table>
+                <tr>
+                    <th>Purpose</th>
+                    <th>Font</th>
+                    <th>Example</th>
+                </tr>
+                <tr>
+                    <td>Headings (H1, H2, H3)</td>
+                    <td>Georgia or Garamond (serif)</td>
+                    <td style="font-family: Georgia;"><strong>Service Dog Law</strong></td>
+                </tr>
+                <tr>
+                    <td>Body Text (Paragraphs)</td>
+                    <td>Arial or Open Sans (sans-serif)</td>
+                    <td style="font-family: Arial;">Information about service dog laws and regulations...</td>
+                </tr>
+                <tr>
+                    <td>Navigation</td>
+                    <td>Arial or Helvetica (sans-serif)</td>
+                    <td style="font-family: Arial;"><strong>HOME | LAWS | BLOG | GUIDE | FAQ | CONTACT</strong></td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h2>Site Structure & Navigation</h2>
+            
+            <div class="sitemap">
+                <div class="site-structure">
+                    <h3>Site Map</h3>
+                    <div style="margin-top: 20px; text-align: left;">
+                        <div style="font-weight: bold; color: #2c3e50;">🏠 HOME (index.html)</div>
+                        <div style="margin-left: 20px; margin-top: 10px;">
+                            <div>📄 Laws & Rights (laws.html)</div>
+                            <div>📝 Blog & Stories (blog.html)</div>
+                            <div>📚 Service Dog Life Cycle (lifecycle.html)</div>
+                            <div>❓ FAQ (faq.html)</div>
+                            <div>📧 Contact (contact.html)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <h3>Page Descriptions</h3>
+            <ul>
+                <li><strong>Home Page:</strong> Welcome, hero section, quick overview of key sections, featured blog post, call-to-action</li>
+                <li><strong>Laws & Rights:</strong> Legal information, ADA requirements, housing/employment rights, international laws, resources</li>
+                <li><strong>Blog & Stories:</strong> Personal experiences, encounters with service dogs, tips, real-world scenarios</li>
+                <li><strong>Service Dog Life Cycle:</strong> Guides for training, certification, handling, aging, retirement</li>
+                <li><strong>FAQ:</strong> Common questions about laws, training, rights, public access, etiquette</li>
+                <li><strong>Contact:</strong> Contact form for inquiries, newsletter signup, social links</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Wireframes</h2>
+            
+            <h3>Homepage Wireframe</h3>
+            <div class="wireframe-section">
+                <div class="wireframe-box" style="background: #34495e; color: white; height: 80px;">
+                    HEADER: Logo & Navigation Menu
+                </div>
+                
+                <div class="wireframe-box" style="background: #3498db; color: white; height: 150px;">
+                    HERO SECTION: Hero image + "Know Your Rights. Live Confidently." + Call-to-Action Button
+                </div>
+                
+                <div class="wireframe-box" style="height: 100px;">
+                    FEATURED SECTION: 3 Cards (Laws, Blog, Guide)
+                </div>
+                
+                <div class="wireframe-box" style="height: 100px;">
+                    LATEST BLOG POSTS: Featured article + excerpt
+                </div>
+                
+                <div class="wireframe-box" style="height: 100px;">
+                    CALL-TO-ACTION: "Learn More" or "Get Started" section
+                </div>
+                
+                <div class="wireframe-box" style="background: #34495e; color: white; height: 80px;">
+                    FOOTER: Copyright, links, social media
+                </div>
+            </div>
+            
+            <h3>Inner Page Wireframe (Example: Laws & Rights)</h3>
+            <div class="wireframe-section">
+                <div class="wireframe-box" style="background: #34495e; color: white; height: 80px;">
+                    HEADER: Logo & Navigation Menu
+                </div>
+                
+                <div class="wireframe-box" style="background: #3498db; color: white; height: 100px;">
+                    PAGE TITLE: "Laws & Rights" with breadcrumb
+                </div>
+                
+                <div class="wireframe-box" style="height: 150px;">
+                    MAIN CONTENT: Article text with sections, images, and information
+                </div>
+                
+                <div class="wireframe-box" style="height: 100px;">
+                    SIDEBAR (or bottom): Related links, resources, related posts
+                </div>
+                
+                <div class="wireframe-box" style="background: #34495e; color: white; height: 80px;">
+                    FOOTER: Copyright, links, social media
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Content Outline</h2>
+            
+            <h3>Homepage Content</h3>
+            <ul>
+                <li>Hero section: Tagline and welcome message</li>
+                <li>Quick fact: "Did you know? Service dogs perform over 200 different tasks..."</li>
+                <li>Section highlights: Laws, Blog, Life Cycle Guide</li>
+                <li>Featured blog post</li>
+                <li>Call-to-action: "Explore Our Resources"</li>
+            </ul>
+            
+            <h3>Laws & Rights Page</h3>
+            <ul>
+                <li>ADA (Americans with Disabilities Act) overview</li>
+                <li>What counts as a service dog</li>
+                <li>Public access rights</li>
+                <li>Housing rights (Fair Housing Act)</li>
+                <li>Employment rights</li>
+                <li>International service dog laws (UK, Canada, Australia)</li>
+                <li>Resources and links to legal documents</li>
+            </ul>
+            
+            <h3>Blog & Stories Page</h3>
+            <ul>
+                <li>Personal experiences with service dogs</li>
+                <li>Real encounters in public places</li>
+                <li>Training stories</li>
+                <li>Tips for living with service dogs</li>
+                <li>Interview-style posts from handlers</li>
+            </ul>
+            
+            <h3>Service Dog Life Cycle Page</h3>
+            <ul>
+                <li>Phase 1: Selection and Early Training</li>
+                <li>Phase 2: Advanced Training</li>
+                <li>Phase 3: Certification and Deployment</li>
+                <li>Phase 4: Working Years</li>
+                <li>Phase 5: Aging and Retirement</li>
+            </ul>
+            
+            <h3>FAQ Page</h3>
+            <ul>
+                <li>Can I bring my service dog anywhere?</li>
+                <li>How do I know if something is a real service dog?</li>
+                <li>What's the difference between service dogs and emotional support animals?</li>
+                <li>How long does service dog training take?</li>
+                <li>What should I do if someone denies my service dog access?</li>
+                <li>Are service dogs allowed on airplanes?</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Visual Design Details</h2>
+            
+            <h3>Key Design Elements</h3>
+            <ul>
+                <li><strong>Service dog imagery:</strong> High-quality photos of service dogs in action</li>
+                <li><strong>Icons:</strong> Simple icons for sections (law scales, blog post, guide book, etc.)</li>
+                <li><strong>Cards:</strong> Information displayed in card format for scannability</li>
+                <li><strong>Buttons:</strong> Clear call-to-action buttons with hover effects</li>
+                <li><strong>Spacing:</strong> Clean, organized layout with good white space</li>
+            </ul>
+            
+            <h3>Responsive Design</h3>
+            <ul>
+                <li><strong>Desktop:</strong> Full navigation, 2-3 column layout</li>
+                <li><strong>Tablet:</strong> Hamburger menu, 1-2 column layout</li>
+                <li><strong>Mobile:</strong> Single column, touch-friendly navigation</li>
+            </ul>
+        </section>
+
+        <section class="footer-info">
+            <h3>Client Information</h3>
+            <p><strong>Client Name:</strong> Ian Crabtree</p>
+            <p><strong>Site Topic:</strong> Service Dog Law & Support</p>
+            <p><strong>Created:</strong> November 30, 2026</p>
+            <p><strong>Status:</strong> Site Plan Draft - Ready for Development</p>
+            
+            <div class="info-box" style="margin-top: 20px;">
+                <strong>Next Steps:</strong>
+                <ul style="margin-top: 10px;">
+                    <li>Share this site plan with Lead Developer (lzurch3r)</li>
+                    <li>Confirm page assignments</li>
+                    <li>Create GitHub repository</li>
+                    <li>Begin homepage development</li>
+                    <li>Start content creation</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
